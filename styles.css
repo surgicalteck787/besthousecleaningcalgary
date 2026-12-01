@@ -176,3 +176,29 @@ footer{background:linear-gradient(130deg,#061c4a,#0b427b)}
 .footer-brand img{width:230px!important;height:auto!important;max-height:none!important;object-fit:contain;background:#fff;border-radius:8px;padding:7px}
 @media(max-width:900px){.trust-grid{grid-template-columns:repeat(2,1fr)}.projects-heading,.areas-inner{display:block}.projects-heading p{margin-top:15px}.areas-inner .area-chips{margin-top:24px}.eco-grid{gap:30px}}
 @media(max-width:650px){.top-info-inner{font-size:11px;gap:8px}.top-info-inner span:nth-child(2){display:none}.intro{padding:50px 0}.intro-centered p{font-size:15px}.trust-grid{grid-template-columns:1fr 1fr;gap:16px}.trust-grid>div{grid-template-columns:34px 1fr}.trust-icon{width:34px;height:34px}.projects-grid,.blog-preview-grid,.eco-grid{grid-template-columns:1fr}.project-photo{height:230px}.eco-photo{min-height:270px}.blog-photo{height:190px}.projects-heading p{font-size:14px}.areas-inner{display:block}.area-chips span{font-size:12px;padding:10px 13px}.site-header .brand img{width:185px!important}.footer-brand img{width:200px!important}}
+
+/* Reference-inspired horizontal service cards carousel */
+.service-carousel-block{margin:68px 0 8px}
+.service-carousel-heading{text-align:center;max-width:1050px;margin:0 auto 22px}
+.service-carousel-heading h2{font-size:clamp(25px,3vw,38px);font-weight:900;letter-spacing:.02em;color:#238e83;margin:0 0 12px}
+.service-carousel-heading p{max-width:860px;margin:0 auto;color:#687783;font-size:17px;line-height:1.65}
+.service-carousel-controls{display:flex;justify-content:flex-end;gap:9px;margin:0 0 12px}
+.service-carousel-arrow{width:42px;height:42px;border:1px solid #b8d7d4;border-radius:50%;background:#fff;color:#258f84;font-size:27px;line-height:1;cursor:pointer;transition:.2s}
+.service-carousel-arrow:hover{background:#258f84;color:#fff}
+.service-carousel{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:0 2px 15px;scrollbar-width:thin;scrollbar-color:#93c9c1 transparent}
+.service-slide-card{flex:0 0 clamp(280px,31vw,410px);scroll-snap-align:start;position:relative;background:#f8f9fb;border:1px solid #e7ecee;border-radius:22px 22px 10px 10px;overflow:hidden;text-align:center;box-shadow:0 9px 26px rgba(20,45,60,.1)}
+.service-slide-image{height:305px;background-position:center;background-size:cover;background-color:#dfe8ea}
+.service-slide-card h3{position:relative;margin:-30px 18px 0;min-height:62px;display:flex;align-items:center;justify-content:center;padding:12px 15px;background:#fff;border:1px solid #80b5ac;border-radius:12px;color:#418f86;font-size:clamp(17px,1.5vw,23px);font-weight:500;line-height:1.3;z-index:2}
+.service-slide-card p{max-width:310px;margin:21px auto 12px;padding:0 14px;color:#6e747a;font-size:17px;line-height:1.55;min-height:104px}
+.service-book-btn{display:inline-flex;align-items:center;gap:9px;margin:0 auto 22px;padding:11px 20px;border-radius:30px;background:#248f84;color:white;font-size:14px;font-weight:700;text-decoration:none;box-shadow:0 5px 14px rgba(36,143,132,.18)}
+.service-book-btn:hover{background:#0d7068}
+.carousel-regular{background-image:url('https://images.unsplash.com/photo-1581578949510-f6e6c7c5b8c1?auto=format&fit=crop&w=1000&q=85')}
+.carousel-deep{background-image:url('https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=1000&q=85')}
+.carousel-moveout{background-image:url('https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1000&q=85')}
+.carousel-postreno{background-image:url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=85')}
+.carousel-airbnb{background-image:url('https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1000&q=85')}
+.carousel-apartment{background-image:url('https://images.unsplash.com/photo-1600213782212-6c5e3c9f2f6f?auto=format&fit=crop&w=1000&q=85')}
+.carousel-spring{background-image:url('https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?auto=format&fit=crop&w=1000&q=85')}
+.carousel-kitchen{background-image:url('https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=1000&q=85')}
+.carousel-bathroom{background-image:url('https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=1000&q=85')}
+@media(max-width:650px){.service-carousel-block{margin-top:45px}.service-carousel-heading h2{font-size:23px}.service-carousel-heading p{font-size:15px;padding:0 8px}.service-carousel-controls{margin-bottom:9px}.service-slide-card{flex-basis:82vw}.service-slide-image{height:230px}.service-slide-card h3{font-size:18px;min-height:58px}.service-slide-card p{font-size:15px;min-height:100px}.service-carousel{gap:15px}}
