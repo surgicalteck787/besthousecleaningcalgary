@@ -248,3 +248,19 @@ footer{background:linear-gradient(130deg,#061c4a,#0b427b)}
 .comparison-card h3{margin:18px 10px 8px;text-align:center;color:#0d2e6c;font-size:21px}
 .comparison-card p{margin:0 auto 14px;max-width:450px;text-align:center;color:#6c7880;line-height:1.6}
 @media(max-width:700px){.before-after-grid{grid-template-columns:1fr;gap:20px}.comparison-image{height:260px}.comparison-card h3{font-size:19px}}
+
+/* Restore original four comparisons and retain the two requested new cards */
+.before-after-grid{grid-template-columns:repeat(2,minmax(0,1fr));max-width:1120px;margin:0 auto;gap:26px}
+.comparison-image{height:320px;position:relative;overflow:hidden;background-size:cover;background-position:center}
+.comparison-image:before{display:block!important;content:"";position:absolute;inset:0 50% 0 0;background-size:cover;background-position:center;filter:saturate(.7) brightness(.72);border-right:3px solid white;z-index:1}
+.comparison-image:after{display:block!important;content:"";position:absolute;left:50%;top:0;bottom:0;width:3px;background:#fff;z-index:2}
+.comparison-bathroom{background-image:url('https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1000&q=85')}.comparison-bathroom:before{background-image:url('https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=1000&q=85')}
+.comparison-oven{background-image:url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=85')}.comparison-oven:before{background-image:url('https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=1000&q=85')}
+.comparison-counter{background-image:url('https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1000&q=85')}.comparison-counter:before{background-image:url('https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1000&q=85')}
+.comparison-floor{background-image:url('https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1000&q=85')}.comparison-floor:before{background-image:url('https://images.unsplash.com/photo-1600213782212-6c5e3c9f2f6f?auto=format&fit=crop&w=1000&q=85')}
+.comparison-bathroom-extra{background-image:url('https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1000&q=85')}.comparison-bathroom-extra:before{background-image:url('https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=1000&q=85')}
+.comparison-fridge{background-image:url('https://images.unsplash.com/photo-1584568694244-14fbdf83bd30?auto=format&fit=crop&w=1000&q=85')}.comparison-fridge:before{background-image:url('https://images.unsplash.com/photo-1571175443880-49e1d3b0c9a3?auto=format&fit=crop&w=1000&q=85')}
+.comparison-label{top:43%;bottom:auto;z-index:4;padding:10px 16px;color:#58636d;background:rgba(255,255,255,.93);font-weight:600}
+.comparison-label.before{left:16px}.comparison-label.after{right:16px}
+.comparison-divider{display:flex!important;z-index:5;top:43%;}
+@media(max-width:700px){.before-after-grid{grid-template-columns:1fr;gap:18px}.comparison-image{height:250px}}
