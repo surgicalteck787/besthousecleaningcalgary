@@ -1,1 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300"><defs><linearGradient id="blue" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#19a8dc"/><stop offset="1" stop-color="#064e91"/></linearGradient><linearGradient id="lime"><stop stop-color="#a7d93c"/><stop offset="1" stop-color="#4d9a27"/></linearGradient><linearGradient id="navy" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#142d70"/><stop offset="1" stop-color="#061746"/></linearGradient></defs><g transform="translate(24 16)"><path d="M25 144L170 25 292 126 410 26 408 75 298 183 170 82 69 166V250H25Z" fill="url(#blue)" stroke="#0874b9" stroke-width="8" stroke-linejoin="round"/><path d="M85 153L170 86 268 169V250H85Z" fill="#fff" stroke="#0b4f8e" stroke-width="9"/><path d="M102 170L170 112 234 170V250H102Z" fill="#eaf8fc"/><path d="M126 186V250H214V186L170 150Z" fill="url(#blue)" stroke="#168ec5" stroke-width="6"/><path d="M147 250V203H193V250" fill="#082b61" stroke="#fff" stroke-width="4"/><circle cx="183" cy="226" r="4" fill="#fff"/><path d="M33 252H265" stroke="url(#lime)" stroke-width="10" stroke-linecap="round"/><path d="M78 135L164 65 182 85 98 157Z" fill="url(#lime)" stroke="#6baf34" stroke-width="5"/><path d="M310 122C326 68 364 31 404 16C386 65 361 105 322 142Z" fill="url(#lime)" stroke="#76b83a" stroke-width="3"/><path d="M339 117C349 79 378 51 397 37" fill="none" stroke="#fff" stroke-width="4" opacity=".6"/><g fill="#8cc63f"><path d="M378 58C360 37 368 16 384 6C397 28 395 45 378 58Z"/><path d="M408 79C394 59 403 42 420 34C429 55 424 71 408 79Z"/></g><g fill="#fff"><path d="M340 30L347 46 363 53 347 60 340 76 333 60 317 53 333 46Z"/><path d="M288 197L294 211 308 217 294 223 288 237 282 223 268 217 282 211Z"/></g><path d="M286 154C311 146 325 137 339 123L331 155 315 173 286 177Z" fill="url(#blue)"/><path d="M320 180L337 170 354 182V224H320Z" fill="#168ec5" stroke="#0b4f8e" stroke-width="5"/><path d="M329 165L344 158 359 167 355 181 330 181Z" fill="#0b4f8e"/><path d="M337 157L349 151 361 156 359 165 337 165Z" fill="#fff"/><path d="M352 190L366 198 358 210 347 203Z" fill="#18a5d8"/></g><g font-family="Montserrat,Arial,sans-serif" font-weight="900"><text x="430" y="115" font-size="83" letter-spacing="3" fill="url(#navy)">BEST</text><text x="430" y="195" font-size="73" letter-spacing="1.5" fill="url(#navy)">HOUSE CLEANING</text><path d="M430 215H963" stroke="url(#lime)" stroke-width="8" stroke-linecap="round"/><text x="510" y="270" font-size="48" letter-spacing="15" fill="#142d70">CALGARY</text><path d="M430 257H480M900 257H963" stroke="#168ec5" stroke-width="6" stroke-linecap="round"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+<defs>
+ <linearGradient id="roofBlue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#20a9df"/><stop offset="1" stop-color="#07558f"/></linearGradient>
+ <linearGradient id="leafGreen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b5e44a"/><stop offset="1" stop-color="#5a9d2c"/></linearGradient>
+ <linearGradient id="navy" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#17377c"/><stop offset="1" stop-color="#061b4b"/></linearGradient>
+</defs>
+<!-- Clean geometric house mark -->
+<g transform="translate(28 24)">
+ <path d="M24 166 174 42 303 151 430 42" fill="none" stroke="url(#roofBlue)" stroke-width="27" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M78 145V294H287V145" fill="none" stroke="#0b4f8b" stroke-width="20" stroke-linejoin="round"/>
+ <path d="M97 156 177 91 268 158V294H97Z" fill="#fff"/>
+ <path d="M132 184H232V294H132Z" fill="#eaf7fc"/>
+ <path d="M150 205H215V294H150Z" fill="url(#roofBlue)" stroke="#0a5b99" stroke-width="7"/>
+ <path d="M172 238H193V294H172Z" fill="#08295e" stroke="#fff" stroke-width="5"/>
+ <circle cx="187" cy="267" r="4.5" fill="#fff"/>
+ <path d="M112 143 177 91 246 143 225 163 177 127 133 164Z" fill="url(#leafGreen)"/>
+ <path d="M302 132C318 79 355 37 398 17 383 70 355 112 315 150Z" fill="url(#leafGreen)"/>
+ <path d="M334 119C353 77 374 48 397 31" stroke="#fff" stroke-width="5" stroke-linecap="round" fill="none" opacity=".65"/>
+ <path d="M363 57C348 35 358 14 374 2 391 25 384 45 363 57Z" fill="#82bc39"/>
+ <path d="M397 86C381 66 390 46 407 35 422 56 417 74 397 86Z" fill="#82bc39"/>
+ <path d="M318 192 329 218 355 229 329 240 318 266 307 240 281 229 307 218Z" fill="#fff" stroke="#20a9df" stroke-width="3"/>
+ <path d="M29 307H300" stroke="url(#leafGreen)" stroke-width="13" stroke-linecap="round"/>
+</g>
+<g font-family="Arial,Helvetica,sans-serif" font-weight="800">
+ <text x="490" y="145" font-size="104" letter-spacing="3" fill="url(#navy)">BEST</text>
+ <text x="490" y="245" font-size="84" letter-spacing="1" fill="url(#navy)">HOUSE CLEANING</text>
+ <path d="M490 269H1165" stroke="url(#leafGreen)" stroke-width="9" stroke-linecap="round"/>
+ <text x="645" y="333" font-size="57" letter-spacing="17" fill="#153578">CALGARY</text>
+ <path d="M490 320H600M1065 320H1165" stroke="#1497c9" stroke-width="7" stroke-linecap="round"/>
+</g>
+</svg>
