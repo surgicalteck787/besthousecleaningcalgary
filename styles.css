@@ -89,3 +89,8 @@ footer{background:linear-gradient(125deg,#061c4a,#0b427b);color:#fff}
 .nav-dropdown-feature{background:#eff8fc}
 .nav-dropdown-column .dropdown-all{color:#0b4f91}
 @media(max-width:700px){.nav-wrap{height:76px}.site-header .brand img{width:200px;max-height:64px}.nav-wrap nav{top:76px;background:#fff;border-top:1px solid #e4edf4}.footer-brand img{width:225px}.hero-slider,.hero-slides{min-height:590px}}
+
+/* Prevent logo scaling artifacts: render the refreshed SVG at natural proportions */
+.site-header .brand img{width:230px!important;height:auto!important;max-height:none!important;object-fit:contain;image-rendering:auto;}
+.footer-brand img{width:235px!important;height:auto!important;max-height:none!important;object-fit:contain;}
+@media(max-width:700px){.site-header .brand img{width:185px!important}.footer-brand img{width:210px!important}}
