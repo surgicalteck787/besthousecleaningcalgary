@@ -94,3 +94,85 @@ footer{background:linear-gradient(125deg,#061c4a,#0b427b);color:#fff}
 .site-header .brand img{width:230px!important;height:auto!important;max-height:none!important;object-fit:contain;image-rendering:auto;}
 .footer-brand img{width:235px!important;height:auto!important;max-height:none!important;object-fit:contain;}
 @media(max-width:700px){.site-header .brand img{width:185px!important}.footer-brand img{width:210px!important}}
+
+/* Homepage redesign inspired by Calgary Cleaning Pros' content structure; original branding retained */
+.top-info-bar{background:#09265d;color:#f5faff;font-size:13px}
+.top-info-inner{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:9px 0}
+.top-info-inner span:nth-child(2){opacity:.86}
+.top-phone{font-weight:800;color:#a9dc55;text-decoration:none}
+.site-header{position:sticky;top:0;z-index:100;background:#fff}
+.site-header .brand img{width:235px!important;height:auto!important;max-height:none!important;object-fit:contain}
+.intro{background:#f0f8fc;padding:72px 0}
+.intro-centered{max-width:940px;text-align:center;margin:0 auto}
+.intro-centered h2{font-size:clamp(32px,4vw,48px);margin:14px auto 20px;color:#0c2c68}
+.intro-centered p{max-width:850px;margin:0 auto 25px;font-size:17px;line-height:1.85;color:#53647a}
+.intro-centered .btn{margin:0 auto}
+.services{background:#fff}
+.section-head{align-items:center}
+.section-head h2,.projects-heading h2,.areas-inner h2,.eco-grid h2,.blog-preview h2{color:#0d2e6c}
+.service-card{border:1px solid #e0eaf2;box-shadow:0 5px 16px rgba(7,39,92,.04);border-radius:13px}
+.service-card:hover{transform:translateY(-5px);box-shadow:0 18px 38px rgba(7,39,92,.13)}
+.service-body a{color:#137fb6}
+.btn-primary,.nav-cta,.submit{background:linear-gradient(135deg,#0b4f91,#149bc9)!important;color:#fff!important}
+.btn-primary:hover,.nav-cta:hover,.submit:hover{filter:brightness(.94)}
+.eyebrow{color:#168fc5}
+h1 em,h2 em{color:#8cbd39}
+.hero-slide h1 em{color:#b2e15a}
+.hero-slide-shade{background:linear-gradient(90deg,rgba(5,25,70,.9),rgba(8,48,97,.64) 52%,rgba(7,34,70,.12))}
+.hero-slide .eyebrow{color:#c1e66d}
+.hero-dot.active{background:#9dcc42;border-color:#9dcc42}
+.process{background:linear-gradient(130deg,#09265d,#0d5895)}
+.process .eyebrow{color:#b4e45a}
+.process h2{color:#fff}
+.step>span{color:#b4e45a}
+.trust-strip{background:#f3f8fc;padding:34px 0}
+.trust-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.trust-grid>div{display:grid;grid-template-columns:44px 1fr;column-gap:12px;align-items:center}
+.trust-icon{grid-row:span 2;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:#e0f1f8;color:#0e78aa;font-weight:900;font-size:18px}
+.trust-grid strong{color:#0c2e6a;font-size:14px}
+.trust-grid small{color:#637287;font-size:12px;margin-top:3px}
+.projects-section{background:#fff}
+.projects-heading{display:flex;justify-content:space-between;align-items:end;gap:35px;margin-bottom:28px}
+.projects-heading p{max-width:470px;color:#637287;line-height:1.75}
+.projects-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.project-photo{height:300px;border-radius:14px;position:relative;overflow:hidden;background-position:center;background-size:cover}
+.project-photo:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(5,26,67,.7),transparent 55%)}
+.project-photo span{position:absolute;bottom:20px;left:20px;color:#fff;font-weight:800;font-size:19px;z-index:1}
+.project-one{background-image:url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=85')}
+.project-two{background-image:url('https://images.unsplash.com/photo-160021大?auto=format&fit=crop&w=1000&q=85')}
+.project-three{background-image:url('https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1000&q=85')}
+.areas-section{background:#eff8fb}
+.areas-inner{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}
+.areas-inner p{color:#617187;line-height:1.75}
+.area-chips{display:flex;flex-wrap:wrap;gap:11px}
+.area-chips span{padding:12px 17px;border-radius:999px;background:#fff;border:1px solid #d7e9f2;color:#0b4c83;font-weight:700;font-size:14px;box-shadow:0 3px 10px rgba(9,44,90,.04)}
+.eco-section{background:#fff}
+.eco-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+.eco-photo{min-height:410px;border-radius:15px;background:center/cover url('https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1100&q=85')}
+.eco-grid p{color:#607188;line-height:1.8}
+.eco-grid ul{padding-left:20px;color:#123a72;line-height:2}
+.blog-preview{background:#f4f8fc}
+.blog-preview-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.blog-preview-grid article{background:#fff;border:1px solid #e3edf4;border-radius:13px;overflow:hidden;padding-bottom:22px}
+.blog-photo{height:205px;background-position:center;background-size:cover}
+.blog-one{background-image:url('https://images.unsplash.com/photo-1581578949510-f6e6c7c5b8c1?auto=format&fit=crop&w=900&q=85')}
+.blog-two{background-image:url('https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=85')}
+.blog-three{background-image:url('https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=900&q=85')}
+.blog-preview-grid article>span{display:block;margin:20px 22px 9px;color:#168fc5;font-size:11px;font-weight:800;letter-spacing:1.2px}
+.blog-preview-grid h3{margin:0 22px 10px;color:#0b2e6c;font-size:19px;line-height:1.4}
+.blog-preview-grid article p{margin:0 22px;color:#637287;line-height:1.65;font-size:14px}
+.testimonial{background:#eaf5fa}
+.testimonial h2{color:#0b2e6c}
+.stars{color:#9acb3c}
+.quote-section{background:linear-gradient(135deg,#09265d,#0d548f)}
+.quote-copy h2,.quote-copy p,.quote-copy .contact-detail strong,.quote-copy .contact-detail small{color:#fff}
+.quote-copy .eyebrow{color:#b8e65e}
+.quote-form{background:#fff;border:1px solid #dceaf2;box-shadow:0 12px 34px rgba(0,0,0,.12);border-radius:14px}
+.quote-form h3{color:#0b2e6c}
+.faq{background:#f4f8fc}
+.faq-list details{background:#fff;border:1px solid #dfeaf2;border-radius:9px;padding:16px 18px;margin-bottom:10px}
+.faq-list summary{color:#0d2e6c}
+footer{background:linear-gradient(130deg,#061c4a,#0b427b)}
+.footer-brand img{width:230px!important;height:auto!important;max-height:none!important;object-fit:contain;background:#fff;border-radius:8px;padding:7px}
+@media(max-width:900px){.trust-grid{grid-template-columns:repeat(2,1fr)}.projects-heading,.areas-inner{display:block}.projects-heading p{margin-top:15px}.areas-inner .area-chips{margin-top:24px}.eco-grid{gap:30px}}
+@media(max-width:650px){.top-info-inner{font-size:11px;gap:8px}.top-info-inner span:nth-child(2){display:none}.intro{padding:50px 0}.intro-centered p{font-size:15px}.trust-grid{grid-template-columns:1fr 1fr;gap:16px}.trust-grid>div{grid-template-columns:34px 1fr}.trust-icon{width:34px;height:34px}.projects-grid,.blog-preview-grid,.eco-grid{grid-template-columns:1fr}.project-photo{height:230px}.eco-photo{min-height:270px}.blog-photo{height:190px}.projects-heading p{font-size:14px}.areas-inner{display:block}.area-chips span{font-size:12px;padding:10px 13px}.site-header .brand img{width:185px!important}.footer-brand img{width:200px!important}}
