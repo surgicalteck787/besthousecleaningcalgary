@@ -19,3 +19,6 @@
 
 /* Match the supplied reference design for the intro band */
 .calgary-intro-band{background:#effbfb;padding:30px 0 76px;color:#4b5a54}.calgary-intro-inner{width:min(1515px,calc(100% - 48px));max-width:none;margin:0 auto}.calgary-intro-band h2{text-align:center;font-family:Arial,Helvetica,sans-serif;font-size:clamp(28px,2.5vw,44px);line-height:1.2;font-weight:700;color:#414b48;margin:0 0 42px;letter-spacing:0}.calgary-intro-band p{margin:0;font-family:Arial,Helvetica,sans-serif;font-size:clamp(15px,1.1vw,19px);line-height:1.08;color:#53615d;font-weight:400}@media(max-width:700px){.calgary-intro-band{padding:25px 0 42px}.calgary-intro-inner{width:calc(100% - 34px)}.calgary-intro-band h2{font-size:25px;line-height:1.25;margin-bottom:24px}.calgary-intro-band p{font-size:14px;line-height:1.45}}
+
+/* Center Services section heading and supporting copy */
+.services .section-head{display:block;text-align:center;margin-bottom:35px}.services .section-head h2{text-align:center;margin:0 auto}.services .section-head>p{text-align:center;margin:14px auto 0;max-width:650px}
