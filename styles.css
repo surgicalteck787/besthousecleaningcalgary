@@ -264,3 +264,9 @@ footer{background:linear-gradient(130deg,#061c4a,#0b427b)}
 .comparison-label.before{left:16px}.comparison-label.after{right:16px}
 .comparison-divider{display:flex!important;z-index:5;top:43%;}
 @media(max-width:700px){.before-after-grid{grid-template-columns:1fr;gap:18px}.comparison-image{height:250px}}
+
+/* Hero slider: cleaner-at-work scenes, full subject visible on right side */
+.hero-slide{background-size:auto 100%;background-repeat:no-repeat;background-position:right center;background-color:#163e34}
+.hero-slide-shade{background:linear-gradient(90deg,rgba(12,43,35,.97) 0%,rgba(12,43,35,.88) 36%,rgba(12,43,35,.45) 62%,rgba(12,43,35,.04) 100%)}
+@media(max-width:900px){.hero-slide{background-size:auto 100%;background-position:72% center}.hero-slide-shade{background:linear-gradient(90deg,rgba(12,43,35,.96) 0%,rgba(12,43,35,.76) 56%,rgba(12,43,35,.22) 100%)}}
+@media(max-width:700px){.hero-slide{background-size:auto 100%;background-position:76% center}.hero-slide-shade{background:linear-gradient(90deg,rgba(12,43,35,.94) 0%,rgba(12,43,35,.8) 66%,rgba(12,43,35,.35) 100%)}}
