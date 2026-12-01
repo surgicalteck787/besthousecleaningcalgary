@@ -22,3 +22,6 @@
 
 /* Center Services section heading and supporting copy */
 .services .section-head{display:block;text-align:center;margin-bottom:35px}.services .section-head h2{text-align:center;margin:0 auto}.services .section-head>p{text-align:center;margin:14px auto 0;max-width:650px}
+
+/* Center the hero-adjacent Calgary intro heading and paragraph like Services */
+.calgary-intro-band h2{text-align:center}.calgary-intro-band p{text-align:center;max-width:1515px;margin-left:auto;margin-right:auto}
