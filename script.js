@@ -8,3 +8,16 @@ const servicesToggle=document.querySelector('.nav-dropdown-toggle');const servic
 const serviceCarousel=document.querySelector('#serviceCarousel');
 document.querySelector('[data-services-next]')?.addEventListener('click',()=>serviceCarousel?.scrollBy({left:serviceCarousel.clientWidth*.78,behavior:'smooth'}));
 document.querySelector('[data-services-prev]')?.addEventListener('click',()=>serviceCarousel?.scrollBy({left:-serviceCarousel.clientWidth*.78,behavior:'smooth'}));
+
+/* Auto-advance cards; pause while visitors hover, focus or interact */
+(()=> {
+ const rail=document.querySelector('#serviceCarousel');
+ if(!rail) return;
+ let pauseUntil=0;
+ const cardStep=()=>{const card=rail.querySelector('.service-slide-card');if(!card)return rail.clientWidth*.75;const gap=parseFloat(getComputedStyle(rail).gap)||0;return card.getBoundingClientRect().width+gap;};
+ const advance=()=>{if(Date.now()<pauseUntil||rail.matches(':hover')||rail.contains(document.activeElement))return;const max=rail.scrollWidth-rail.clientWidth;if(rail.scrollLeft>=max-8)rail.scrollTo({left:0,behavior:'smooth'});else rail.scrollBy({left:cardStep(),behavior:'smooth'});};
+ const pause=(ms=5000)=>{pauseUntil=Date.now()+ms;};
+ rail.addEventListener('pointerenter',()=>pause(999999));rail.addEventListener('pointerleave',()=>pause(1500));rail.addEventListener('focusin',()=>pause(999999));rail.addEventListener('focusout',()=>pause(1500));rail.addEventListener('touchstart',()=>pause(8000),{passive:true});rail.addEventListener('wheel',()=>pause(5000),{passive:true});
+ document.querySelector('[data-services-next]')?.addEventListener('click',()=>pause(6000));document.querySelector('[data-services-prev]')?.addEventListener('click',()=>pause(6000));
+ setInterval(advance,3200);
+})();
