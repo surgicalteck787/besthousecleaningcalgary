@@ -25,3 +25,8 @@
 
 /* Center the hero-adjacent Calgary intro heading and paragraph like Services */
 .calgary-intro-band h2{text-align:center}.calgary-intro-band p{text-align:center;max-width:1515px;margin-left:auto;margin-right:auto}
+
+/* Brand logo sizing */
+.site-header .brand img{display:block;width:225px;max-width:100%;height:auto}
+.footer-brand img{display:block;width:225px;max-width:100%;height:auto}
+@media(max-width:600px){.site-header .brand img{width:185px}.footer-brand img{width:200px}}
