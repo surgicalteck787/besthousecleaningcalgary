@@ -202,3 +202,10 @@ footer{background:linear-gradient(130deg,#061c4a,#0b427b)}
 .carousel-kitchen{background-image:url('https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=1000&q=85')}
 .carousel-bathroom{background-image:url('https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=1000&q=85')}
 @media(max-width:650px){.service-carousel-block{margin-top:45px}.service-carousel-heading h2{font-size:23px}.service-carousel-heading p{font-size:15px;padding:0 8px}.service-carousel-controls{margin-bottom:9px}.service-slide-card{flex-basis:82vw}.service-slide-image{height:230px}.service-slide-card h3{font-size:18px;min-height:58px}.service-slide-card p{font-size:15px;min-height:100px}.service-carousel{gap:15px}}
+
+/* Auto-moving services carousel with hover lift */
+.service-carousel{padding-top:12px;padding-bottom:24px;overflow-y:hidden}
+.service-slide-card{transition:transform .28s ease,box-shadow .28s ease,border-color .28s ease;transform-origin:center center}
+.service-slide-card:hover{transform:translateY(-7px) scale(1.025);box-shadow:0 18px 38px rgba(8,39,82,.19);border-color:#8cc9bf;z-index:3}
+.service-slide-card:hover .service-slide-image{filter:saturate(1.08);transition:filter .25s ease}
+@media(prefers-reduced-motion:reduce){.service-carousel{scroll-behavior:auto}.service-slide-card{transition:none}}
