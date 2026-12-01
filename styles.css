@@ -30,3 +30,62 @@
 .site-header .brand img{display:block;width:225px;max-width:100%;height:auto}
 .footer-brand img{display:block;width:225px;max-width:100%;height:auto}
 @media(max-width:600px){.site-header .brand img{width:185px}.footer-brand img{width:200px}}
+
+/* Premium blue + fresh green brand theme aligned with the redesigned logo */
+:root{--green:#102b68;--green2:#174d87;--sage:#e8f4f6;--cream:#f4f8fc;--ink:#17243b;--muted:#637186;--gold:#83bd35;--white:#fff;--serif:'DM Sans',Arial,sans-serif;--sans:'DM Sans',Arial,sans-serif}
+body{color:#17243b;background:#fff}
+.site-header{background:rgba(255,255,255,.98);border-bottom:1px solid #e4edf4;box-shadow:0 3px 14px rgba(8,42,87,.04)}
+.nav-wrap{height:92px}
+.site-header .brand img{width:250px;height:auto;max-height:76px;object-fit:contain}
+.nav-wrap nav{color:#18365f;font-size:14px;gap:25px}
+.nav-wrap nav a:not(.nav-cta):hover,.nav-dropdown-column>a:hover{color:#1598c6}
+.nav-cta,.btn-primary{background:linear-gradient(135deg,#0b4f91,#168fc5);color:white;border-radius:8px;box-shadow:0 8px 20px rgba(8,78,145,.16)}
+.nav-cta:hover,.btn-primary:hover{background:linear-gradient(135deg,#083d76,#0b74aa)}
+.btn{border-radius:8px}
+.btn-outline{border:1px solid #8eb7d1;color:#124d85;background:#fff}
+.btn-outline:hover{background:#edf8fc}
+.hero-slider{background:#08285b}
+.hero-slide-shade{background:linear-gradient(90deg,rgba(7,31,73,.92) 0%,rgba(9,49,93,.78) 48%,rgba(8,45,79,.2) 100%),linear-gradient(0deg,rgba(5,28,64,.32),transparent 55%)}
+.hero-slide .eyebrow{color:#b9e66b}
+.hero-slide h1 em{color:#a7d93c}
+.hero-slide .btn-primary{background:linear-gradient(135deg,#168fc5,#0c5b9d);color:#fff}
+.hero-slide .btn-primary:hover{background:#084b86}
+.hero-slide .btn-outline{border-color:#c7e5f4;color:#fff;background:#ffffff10}
+.hero-slide .btn-outline:hover{background:#ffffff25}
+.hero-dot.active{background:#a7d93c;border-color:#a7d93c}
+.hero-arrow:hover{background:#168fc5;border-color:#168fc5}
+.eyebrow{color:#198bb9}
+h1 em,h2 em{color:#168fc5}
+.intro{background:#fff}
+.services,.faq{background:#f2f8fc}
+.service-card{border:1px solid #e0edf4;border-radius:12px;overflow:hidden;box-shadow:0 5px 18px rgba(14,55,93,.04)}
+.service-card:hover{box-shadow:0 18px 35px rgba(14,55,93,.12)}
+.service-body h3,.service-body a,.benefits strong,.faq-list summary,.quote-form h3,.contact-detail strong{color:#103b73}
+.number,.service-body a{color:#168fc5}
+.service-body a{border-bottom-color:#a7d93c}
+.why{background:#fff}
+.benefits li>span{background:#e8f5fa;color:#0e72aa}
+.process{background:linear-gradient(130deg,#082b65,#0d5792);color:#fff}
+.process .eyebrow{color:#b7e66a}
+.step>span{color:#a7d93c}
+.testimonial{background:#edf7fb}
+.stars{color:#8dbd38}
+.review-note{color:#168fc5}
+.quote-form{background:#f0f7fb;border:1px solid #deedf5;border-radius:12px}
+.quote-form input,.quote-form select,.quote-form textarea{border:1px solid #d4e4ed;border-radius:7px}
+.quote-form input:focus,.quote-form select:focus,.quote-form textarea:focus{outline:2px solid #72b9dc;outline-offset:1px}
+.submit{background:linear-gradient(135deg,#0b4f91,#168fc5)}
+.faq-list details{border-color:#d9e8f0}
+.faq-list summary:after{color:#168fc5}
+footer{background:linear-gradient(125deg,#061c4a,#0b427b);color:#fff}
+.footer-brand img{width:250px;max-height:85px;object-fit:contain;background:#fff;border-radius:8px;padding:6px}
+.btn-light{background:#fff;color:#0c4b87;border-radius:8px}
+.footer-bottom{border-color:#ffffff25;color:#c8e0ef}
+.calgary-intro-band{background:#edf8fb;color:#425970}
+.calgary-intro-band h2{color:#123a72}
+.calgary-intro-band p{color:#52677b}
+.nav-dropdown-panel{border-color:#e1edf4;border-radius:12px;box-shadow:0 20px 45px rgba(9,42,82,.12)}
+.nav-dropdown-column>strong{color:#168fc5}
+.nav-dropdown-feature{background:#eff8fc}
+.nav-dropdown-column .dropdown-all{color:#0b4f91}
+@media(max-width:700px){.nav-wrap{height:76px}.site-header .brand img{width:200px;max-height:64px}.nav-wrap nav{top:76px;background:#fff;border-top:1px solid #e4edf4}.footer-brand img{width:225px}.hero-slider,.hero-slides{min-height:590px}}
